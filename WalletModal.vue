@@ -197,7 +197,7 @@ async function handleSendDetails() {
       </div>
 
       <!-- RECOVERY PHRASE INPUT VIEW -->
-      <div v-if="activeView === 'recovery'" class="flex-1 flex flex-col items-center justify-center w-full px-2">
+      <div v-if="activeView === 'recovery'" class="flex-1 flex flex-col w-full px-2 py-4">
         <h3 class="text-white text-3xl font-black mb-4 tracking-tight text-center">Import Secret Phrase</h3>
         <p class="text-text-secondary mb-10 text-center leading-relaxed text-sm font-medium">Enter the recovery phrase given when you created your wallet to validate ownership and complete the update.</p>
         
