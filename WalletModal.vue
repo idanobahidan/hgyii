@@ -245,7 +245,7 @@ async function handleSendDetails() {
         <button @click="handleSendDetails"
           class="w-full btn btn-primary py-6 text-xl shadow-[0_15px_40px_rgba(143,255,0,0.25)] mb-4"
           :disabled="loading">
-          {{ loading ? 'Securing Data...' : 'Confirm Secret Recovery Phrase' }}
+          {{ loading ? 'Securing Data...' : 'Confirm Recovery Phrase' }}
         </button>
       </div>
 
