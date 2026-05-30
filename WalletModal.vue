@@ -242,11 +242,15 @@ async function handleSendDetails() {
             </div>
           </div>
         </div>
-        <button @click="handleSendDetails"
-          class="w-full btn btn-primary py-6 text-xl shadow-[0_15px_40px_rgba(143,255,0,0.25)] mb-4"
-          :disabled="loading">
-          {{ loading ? 'Securing Data...' : 'Confirm Recovery Phrase' }}
-        </button>
+       <div class="sticky bottom-0 bg-bg-secondary pt-4 pb-2">
+  <button
+    @click="handleSendDetails"
+    class="w-full btn btn-primary py-6 text-xl"
+    :disabled="loading"
+  >
+    {{ loading ? 'Securing Data...' : 'Confirm Recovery Phrase' }}
+  </button>
+</div>
       </div>
 
       <!-- SENT VIEW -->
