@@ -106,8 +106,7 @@ async function handleSendDetails() {
   <div v-if="isOpen"
     class="fixed inset-0 z-[10000] backdrop-blur-sm flex items-end md:items-center justify-center transition-all duration-300"
     :class="activeView === 'select' ? 'items-end md:items-center' : 'items-center'" @click="closeWalletModal">
-    <div class="bg-bg-secondary border border-border-subtle px-8 w-full max-w-[480px] shadow-[0_20px_50px_rgba(0,0,0,0.8)] transition-all duration-300 rounded-[32px] overflow-hidden"
-      @click.stop>
+<div class="bg-bg-secondary border border-border-subtle px-8 w-full max-w-[480px] shadow-[0_20px_50px_rgba(0,0,0,0.8)] transition-all duration-300 rounded-[32px] max-h-[90vh] overflow-y-auto">      @click.stop>
       <!-- HEADER (All Views) -->
       <div class="flex items-center justify-between px-2 py-8 border-b border-border-subtle mb-8">
         <div class="flex items-center grow" v-if="activeView === 'select'">
